@@ -1,0 +1,2 @@
+# This file ensures the trace/ directory is tracked by git
+# The actual log files (*.log, *.json) are excluded via .gitignore
